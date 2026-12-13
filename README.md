@@ -12,7 +12,7 @@ Web informativa del "Club Deportivo Calatayud" hecha con Angular y Bootstrap.
 
 ```bash
 npm install
-ng serve
+npx ng serve
 ```
 
 ## Estructura de componentes
