@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { Navbar } from './components/navbar/navbar';
 import { Hero } from './components/hero/hero';
+import { Actividades } from './components/actividades/actividades';
 
 @Component({
   selector: 'app-root',
-  imports: [Navbar, Hero],
+  imports: [Navbar, Hero, Actividades],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

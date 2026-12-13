@@ -1,0 +1,12 @@
+<div class="col-12 col-md-6 col-lg-3 mb-4">
+  <div class="card h-100 shadow-sm">
+    <img [src]="actividad().imagen" class="card-img-top" [alt]="actividad().nombre" style="height: 200px; object-fit: cover;">
+    <div class="card-body">
+      <h5 class="card-title">{{ actividad().nombre }}</h5>
+      <p class="card-text">{{ actividad().descripcion }}</p>
+      @if (actividad().nivel) {
+        <span class="badge text-bg-primary">{{ actividad().nivel }}</span>
+      }
+    </div>
+  </div>
+</div>

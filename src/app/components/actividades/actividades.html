@@ -1,0 +1,10 @@
+<section id="actividades" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Nuestras actividades</h2>
+    <div class="row">
+      @for (actividad of actividades(); track actividad.id) {
+        <app-actividad-card [actividad]="actividad"></app-actividad-card>
+      }
+    </div>
+  </div>
+</section>
